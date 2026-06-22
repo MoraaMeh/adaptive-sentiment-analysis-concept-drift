@@ -1,0 +1,4 @@
+Config,Low_Thresh,High_Thresh,Avg_Accuracy,Min_Accuracy,Avg_F1,Full_Retrain,Incremental,No_Action,Runtime_min
+Lower,0.25,0.6,0.86,0.795,0.8603,450,40,4,11.35
+Current,0.3,0.66,0.8571,0.795,0.8573,386,102,6,10.07
+Higher,0.35,0.7,0.8558,0.795,0.856,356,132,6,9.54
