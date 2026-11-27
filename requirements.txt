@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+scikit-learn
+river
+scikit-posthocs
+matplotlib
+pytest
+# Optional, only for the DistilBERT experiments
+torch
+transformers
